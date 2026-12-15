@@ -70,7 +70,7 @@ Use this rule together with [textlint-rule-no-mix-dearu-desumasu](https://github
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/erutobusiness/textlint-rule-no-plain-form-sentence-ending.git
+    git clone https://github.com/eruto-lint/textlint-rule-no-plain-form-sentence-ending.git
     cd textlint-rule-no-plain-form-sentence-ending
     ```
 2.  Install dependencies:
